@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucy Pharmacy Wholesaler | Dr. Teshome Wammi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* True Full-Screen Hero Layout with high opacity for Dr. Teshome's image */
+        .premium-hero-bg {
+            background-image: linear-gradient(to right, rgba(6, 11, 25, 0.8) 20%, rgba(6, 11, 25, 0.6) 60%, rgba(6, 11, 25, 0.3)), url('thumbnails/image_d604a6.jpg');
+            background-size: cover;
+            background-position: center 20%;
+            background-repeat: no-repeat;
+        }
+
+        /* Shared drug store background overlay (image_d704a6.png) for all other sections */
+        .drugstore-bg-shared {
+            background-image: linear-gradient(to bottom, rgba(248, 250, 252, 0.85), rgba(248, 250, 252, 0.85)), url('thumbnails/image_d704a6.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        /* Immersive dark drug store overlay specifically for the footer contact area */
+        .contact-shelf-bg {
+            background-image: linear-gradient(to bottom, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.8)), url('thumbnails/image_d704a6.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        /* Moving/Scrolling marquee animations */
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .animate-marquee {
+            display: flex;
+            width: max-content;
+            animation: marquee 25s linear infinite;
+        }
+
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollProducts {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .animate-products {
+            display: flex;
+            width: max-content;
+            animation: scrollProducts 35s linear infinite;
+        }
+
+        .animate-products:hover {
+            animation-play-state: paused;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans text-slate-800 scroll-smooth">
+
+    <!-- Sticky Navigation Top Bar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50 border-b-2 border-cyan-600 overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex flex-col md:flex-row justify-between items-center gap-4">
+            
+            <!-- Branding/Logo Section -->
+            <div class="flex items-center space-x-3 shrink-0">
+                <div class="bg-cyan-600 text-white p-2 rounded-lg font-bold text-xl shadow">🔬</div>
+                <div>
+                    <h1 class="text-2xl font-black text-slate-900 tracking-tight">Lucy Pharmacy <span class="text-cyan-600">Wholesaler</span></h1>
+                    <p class="text-xs text-slate-500 font-semibold">Premium German Medicine Distributor</p>
+                </div>
+            </div>
+
+            <!-- Moving/Scrolling Header Links Container -->
+            <div class="w-full md:max-w-xl overflow-hidden relative bg-slate-50 rounded-lg py-2 border border-slate-100">
+                <div class="animate-marquee flex space-x-12 whitespace-nowrap">
+                    <a href="#" class="text-sm font-black text-slate-700 hover:text-cyan-600 transition">Home</a>
+                    <a href="#about-section" class="text-sm font-black text-slate-700 hover:text-cyan-600 transition">About Us</a>
+                    <a href="#products-section" class="text-sm font-black text-slate-700 hover:text-cyan-600 transition">Products</a>
+                    <a href="#order-section" class="text-sm font-black text-slate-700 hover:text-cyan-600 transition">Order</a>
+                    <a href="#comment-section" class="text-sm font-black text-slate-700 hover:text-cyan-600 transition">Feedback</a>
+                    <a href="#contact-section" class="text-sm font-black text-slate-700 hover:text-cyan-600 transition">Contact</a>
+                    
+                    <!-- Duplicated Track -->
+                    <a href="#" class="text-sm font-black text-slate-700 hover:text-cyan-600 transition">Home</a>
+                    <a href="#about-section" class="text-sm font-black text-slate-700 hover:text-cyan-600 transition">About Us</a>
+                    <a href="#products-section" class="text-sm font-black text-slate-700 hover:text-cyan-600 transition">Products</a>
+                    <a href="#order-section" class="text-sm font-black text-slate-700 hover:text-cyan-600 transition">Order</a>
+                    <a href="#comment-section" class="text-sm font-black text-slate-700 hover:text-cyan-600 transition">Feedback</a>
+                    <a href="#contact-section" class="text-sm font-black text-slate-700 hover:text-cyan-600 transition">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- True Full-Screen Hero Header Section -->
+    <header class="premium-hero-bg min-h-[calc(100vh-70px)] flex items-center py-12 px-4 relative">
+        <div class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Left Side Content -->
+            <div class="lg:col-span-7 space-y-8 text-center md:text-left z-10">
+                <span class="inline-block bg-gradient-to-r from-cyan-400 to-emerald-400 text-slate-950 text-xs uppercase font-black px-5 py-2 rounded-full shadow-lg tracking-wider transform hover:scale-105 transition duration-300">
+                    ✦ LOOKING AFTER YOUR HEALTH / ጥራት ቅድሚያ ለጤናዎ 
+                </span>
+                <h2 class="text-5xl md:text-7xl font-black text-white leading-tight tracking-tight drop-shadow-2xl">
+                    Welcome to <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-teal-300 to-emerald-400 filter drop-shadow-sm">
+                        Lucy Pharmacy
+                    </span>
+                </h2>
+                <p class="text-lg md:text-xl text-white max-w-xl font-bold leading-relaxed drop-shadow-md">
+                    We make premium wholesale medical distribution highly accessible through direct German imports, strict cold-chain tracking, and clinical authenticity verification blueprints.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 pt-4">
+                    <a href="#order-section" class="bg-gradient-to-r from-cyan-400 to-teal-500 hover:from-cyan-500 hover:to-teal-600 text-slate-950 font-black px-10 py-4 rounded-full shadow-2xl transition-all duration-300 transform hover:-translate-y-0.5 w-full sm:w-auto text-center tracking-wide text-sm uppercase">
+                        Order Now
+                    </a>
+                    <a href="#products-section" class="bg-slate-900/70 hover:bg-slate-900 text-white font-bold px-10 py-4 rounded-full shadow-xl border border-slate-500/40 backdrop-blur-md transition-all duration-300 w-full sm:w-auto text-center text-sm uppercase">
+                        View Inventory
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side Content: Discount Card -->
+            <div class="lg:col-span-5 flex justify-center lg:justify-end z-10">
+                <div class="bg-white/95 backdrop-blur-md p-8 rounded-3xl shadow-2xl border border-white/20 max-w-sm w-full transition hover:scale-[1.03] duration-300">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="bg-red-100 text-red-800 text-[10px] font-black uppercase px-2.5 py-1 rounded">Discount Offer</span>
+                        <span class="text-xs font-bold text-slate-400 bg-slate-100 px-2 py-0.5 rounded">Limited Batch</span>
+                    </div>
+
+                    <h3 class="text-2xl font-black text-slate-900 tracking-tight">Bulk Purchase Savings Program</h3>
+                    <p class="text-xs text-cyan-600 font-bold mt-1">Special Wholesale Rates for Clinical Groups</p>
+                    
+                    <p class="text-sm text-slate-600 mt-4 leading-relaxed">
+                        Access exclusive bulk purchase discounts on systemic therapeutics imported through our direct German channel. Perfect for clinic networks and retail pharmacy groups.
+                    </p>
+                    
+                    <div class="mt-6 pt-4 border-t border-slate-150">
+                        <button class="bg-red-600 hover:bg-red-700 text-white font-bold px-5 py-3 rounded-xl transition shadow text-sm w-full">Request Price Sheet</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Wrapped Non-Home Page Content inside the shared drug store background structure -->
+    <div class="drugstore-bg-shared">
+
+        <!-- About Us Section (With Dr. Teshome Profile Box Explicitly Retained) -->
+        <section id="about-section" class="max-w-6xl mx-auto px-4 py-20">
+            <div class="bg-white/90 backdrop-blur-md rounded-3xl p-8 md:p-12 shadow-xl border border-slate-200/60">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                    
+                    <!-- Left Side: Dr. Teshome's Verified Dossier Card Box -->
+                    <div class="lg:col-span-4 space-y-4">
+                        <div class="bg-slate-50/90 p-6 rounded-2xl border border-slate-150 shadow-inner">
+                            <span class="bg-emerald-100 text-emerald-800 text-[10px] font-black uppercase px-2.5 py-1 rounded">Dossier Access</span>
+                            <h3 class="text-2xl font-black text-slate-900 tracking-tight mt-2">Dr. Teshome Wammi M.D.</h3>
+                            <p class="text-xs text-cyan-600 font-bold mt-0.5">CEO & Medical Director</p>
+                            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                                Ensuring authentic, highly regulated systemic clinical formulations from premium European hubs are reliably deployed straight into Addis Ababa networks.
+                            </p>
+                            <button class="bg-cyan-600 hover:bg-cyan-700 text-white font-bold text-xs px-4 py-2.5 rounded-lg transition shadow mt-5">Request CV Document</button>
+                        </div>
+                    </div>
+
+                    <!-- Right Side: Multi-language Dossier -->
+                    <div class="lg:col-span-8 space-y-6">
+                        <div>
+                            <span class="text-cyan-600 font-bold text-xs uppercase tracking-widest">About Our Leadership</span>
+                            <h3 class="text-3xl font-black text-slate-900 tracking-tight mt-1">Executive Profile & Vision</h3>
+                            <div class="w-12 h-1 bg-cyan-600 mt-2 rounded"></div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
+                            <div class="border-l-4 border-cyan-500 pl-4 space-y-2">
+                                <p class="text-xs text-slate-900 font-bold leading-relaxed">
+                                    Dr. Teshome Wami is a fully licensed corporate clinical pharmacist with over two decades of experience in high-volume pharmaceutical deployment pipelines across East Africa. Under his guidance, Lucy Pharmacy ensures structural clinical compliance, importing authentic therapeutics to satisfy urban pharmaceutical demands seamlessly.
+                                </p>
+                            </div>
+                            <div class="border-l-4 border-slate-400 pl-4 space-y-2">
+                                <p class="text-xs text-slate-900 font-bold leading-relaxed">
+                                    ዶ/ር ተሾመ ዋሚ ከሁለት አስርት ዓመታት በላይ በመድኃኒት አቅርቦትና ስርጭት ዘርፍ ሰፊ ልምድ ያካበቱ አንጋፋ የፋርማሲ ባለሙያ ናቸው። በሳቸው መሪነት ሉሲ ፋርማሲ ከጀርመንና ከተለያዩ የአውሮፓ አገራት ጥራታቸውን የጠበቁ መድኃኒቶችን በቀጥታ በማስመጣት በአዲስ አበባና በተለያዩ ክልሎች አስተማማኝ አቅርቦት እያረጋገጠ ይገኛል።
+                                </p>
+                            </div>
+                            <div class="border-l-4 border-emerald-500 pl-4 space-y-2">
+                                <p class="text-xs text-slate-900 font-bold leading-relaxed">
+                                    Dr. Teshome Wami ist ein approbierter Pharmazeut mit über zwanzig Jahren fundierter Erfahrung im pharmazeutischen Großhandel. Er leitet die strategic Beschaffung direkt aus Europa und implementiert anspruchsvolle Qualitätssicherungsstandards zur lückenlosen Versorgung klinischer Netzwerke in Äthiopien.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Showcase Inventory Section -->
+        <section id="products-section" class="py-20 px-4 border-t border-slate-200/40 overflow-hidden">
+            <div class="max-w-6xl mx-auto">
+                
+                <div class="text-center lg:text-left mb-12 bg-white/80 backdrop-blur-md p-6 rounded-2xl inline-block shadow-sm">
+                    <h3 class="text-3xl font-black text-slate-900 tracking-tight">Available Medicines List / የሚገኙ መድኃኒቶች ዝርዝር</h3>
+                    <p class="text-sm text-slate-600 mt-2 max-w-xl">
+                        Explore our verified batch supply. Click **Buy Now** on any medicine to pre-populate your wholesale dispatch request below instantly.
+                    </p>
+                </div>
+
+                <!-- Moving/Scrolling Drug Carousel Container -->
+                <div class="w-full overflow-hidden bg-slate-900/40 backdrop-blur-md p-6 rounded-3xl border border-slate-700/30 relative shadow-2xl">
+                    <div class="animate-products space-x-6 flex">
+                        
+                        <!-- Drug Cards -->
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 w-72 shrink-0 flex flex-col justify-between">
+                            <div>
+                                <span class="bg-cyan-50 text-cyan-700 text-[10px] px-2.5 py-1 rounded-full font-black uppercase">Antibiotic</span>
+                                <h4 class="text-lg font-bold text-slate-900 mt-2">Amoxicillin / አሞክሲሲሊን</h4>
+                                <p class="text-xs text-slate-500 mt-1">High-grade bacterial infection counter-agent.</p>
+                            </div>
+                            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                                <div>
+                                    <p class="text-[10px] uppercase text-slate-400 font-bold">Price / Stock</p>
+                                    <p class="text-sm font-black text-slate-900">1,250 ETB <span class="text-xs text-slate-400 font-normal">/ 450 Box</span></p>
+                                </div>
+                                <button onclick="selectMedicine('Amoxicillin', '50 Boxes')" class="bg-cyan-600 hover:bg-cyan-700 text-white font-bold text-xs px-3 py-2 rounded-lg transition shadow">Buy Now</button>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 w-72 shrink-0 flex flex-col justify-between">
+                            <div>
+                                <span class="bg-emerald-50 text-emerald-700 text-[10px] px-2.5 py-1 rounded-full font-black uppercase">Pain Relief</span>
+                                <h4 class="text-lg font-bold text-slate-900 mt-2">Paracetamol / ፓራሴታሞል</h4>
+                                <p class="text-xs text-slate-500 mt-1">Analgesic for efficient systemic pain management.</p>
+                            </div>
+                            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                                <div>
+                                    <p class="text-[10px] uppercase text-slate-400 font-bold">Price / Stock</p>
+                                    <p class="text-sm font-black text-slate-900">320 ETB <span class="text-xs text-slate-400 font-normal">/ 1,200 Box</span></p>
+                                </div>
+                                <button onclick="selectMedicine('Paracetamol', '100 Boxes')" class="bg-cyan-600 hover:bg-cyan-700 text-white font-bold text-xs px-3 py-2 rounded-lg transition shadow">Buy Now</button>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 w-72 shrink-0 flex flex-col justify-between">
+                            <div>
+                                <span class="bg-purple-50 text-purple-700 text-[10px] px-2.5 py-1 rounded-full font-black uppercase">Diabetes</span>
+                                <h4 class="text-lg font-bold text-slate-900 mt-2">Metformin / ሜትፎርሚን</h4>
+                                <p class="text-xs text-slate-500 mt-1">Stable glycemic regulator for metabolic health.</p>
+                            </div>
+                            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                                <div>
+                                    <p class="text-[10px] uppercase text-slate-400 font-bold">Price / Stock</p>
+                                    <p class="text-sm font-black text-slate-900">1,850 ETB <span class="text-xs text-slate-400 font-normal">/ 310 Box</span></p>
+                                </div>
+                                <button onclick="selectMedicine('Metformin', '30 Boxes')" class="bg-cyan-600 hover:bg-cyan-700 text-white font-bold text-xs px-3 py-2 rounded-lg transition shadow">Buy Now</button>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 w-72 shrink-0 flex flex-col justify-between">
+                            <div>
+                                <span class="bg-blue-50 text-blue-700 text-[10px] px-2.5 py-1 rounded-full font-black uppercase">Cardio</span>
+                                <h4 class="text-lg font-bold text-slate-900 mt-2">Atorvastatin / አቶርቫስታቲን</h4>
+                                <p class="text-xs text-slate-500 mt-1">Premium lipid-lowering dynamic regulation therapy.</p>
+                            </div>
+                            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                                <div>
+                                    <p class="text-[10px] uppercase text-slate-400 font-bold">Price / Stock</p>
+                                    <p class="text-sm font-black text-slate-900">2,400 ETB <span class="text-xs text-slate-400 font-normal">/ 180 Box</span></p>
+                                </div>
+                                <button onclick="selectMedicine('Atorvastatin', '25 Boxes')" class="bg-cyan-600 hover:bg-cyan-700 text-white font-bold text-xs px-3 py-2 rounded-lg transition shadow">Buy Now</button>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200 w-72 shrink-0 flex flex-col justify-between">
+                            <div>
+                                <span class="bg-amber-50 text-amber-700 text-[10px] px-2.5 py-1 rounded-full font-black uppercase">Gastric</span>
+                                <h4 class="text-lg font-bold text-slate-900 mt-2">Omeprazole / ኦሜፕራዞል</h4>
+                                <p class="text-xs text-slate-500 mt-1">Highly reliable proton-pump acid reflux block.</p>
+                            </div>
+                            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                                <div>
+                                    <p class="text-[10px] uppercase text-slate-400 font-bold">Price / Stock</p>
+                                    <p class="text-sm font-black text-slate-900">410 ETB <span class="text-xs text-slate-400 font-normal">/ 850 Box</span></p>
+                                </div>
+                                <button onclick="selectMedicine('Omeprazole', '150 Boxes')" class="bg-cyan-600 hover:bg-cyan-700 text-white font-bold text-xs px-3 py-2 rounded-lg transition shadow">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Dual Form Block: Order and Comments Panel -->
+        <div class="max-w-6xl mx-auto px-4 py-12 grid grid-cols-1 lg:grid-cols-2 gap-12">
+            
+            <!-- B2B Order Form Panel -->
+            <section id="order-section">
+                <div class="bg-white/90 backdrop-blur-md p-8 rounded-3xl shadow-xl border border-slate-100">
+                    <div class="mb-6">
+                        <h3 class="text-2xl font-black text-slate-900 tracking-tight">B2B Order Form / የጅምላ ማዘዣ ቅጽ</h3>
+                        <div class="w-12 h-1 bg-cyan-500 mt-2 rounded"></div>
+                    </div>
+                    
+                    <form id="order-form" onsubmit="sendOrder(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-xs uppercase font-bold text-slate-500 mb-1">First Name:</label>
+                            <input type="text" id="order_name" required value="melikte yohannes" class="w-full border border-slate-200 rounded-xl p-3.5 focus:outline-none focus:border-cyan-500 bg-slate-50/50 font-semibold">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase font-bold text-slate-500 mb-1">Organization:</label>
+                            <input type="text" id="order_organization" class="w-full border border-slate-200 rounded-xl p-3.5 focus:outline-none focus:border-cyan-500 bg-slate-50/50" placeholder="Hospital or Retail Pharmacy Entity">
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs uppercase font-bold text-slate-500 mb-1">Phone:</label>
+                                <input type="tel" id="order_phone" required class="w-full border border-slate-200 rounded-xl p-3.5 focus:outline-none focus:border-cyan-500 bg-slate-50/50" placeholder="+251 9...">
+                            </div>
+                            <div>
+                                <label class="block text-xs uppercase font-bold text-slate-500 mb-1">Email:</label>
+                                <input type="email" id="order_email" required class="w-full border border-slate-200 rounded-xl p-3.5 focus:outline-none focus:border-cyan-500 bg-slate-50/50" placeholder="client@domain.com">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div class="md:col-span-2">
+                                <label class="block text-xs uppercase font-bold text-slate-500 mb-1">Medicine:</label>
+                                <input type="text" id="order_medicine" required class="w-full border border-slate-200 rounded-xl p-3.5 focus:outline-none focus:border-cyan-500 bg-slate-50/50 font-bold text-cyan-700" placeholder="e.g. Amoxicillin">
+                            </div>
+                            <div>
+                                <label class="block text-xs uppercase font-bold text-slate-500 mb-1">Quantity:</label>
+                                <input type="text" id="order_quantity" required class="w-full border border-slate-200 rounded-xl p-3.5 focus:outline-none focus:border-cyan-500 bg-slate-50/50" placeholder="e.g. 100 Boxes">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase font-bold text-slate-500 mb-1">Notes:</label>
+                            <textarea id="order_notes" rows="2" class="w-full border border-slate-200 rounded-xl p-3.5 focus:outline-none focus:border-cyan-500 bg-slate-50/50 text-sm" placeholder="............"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-slate-900 hover:bg-slate-800 text-cyan-400 font-bold py-4 rounded-xl shadow-lg transition tracking-wide text-sm">
+                            Dispatch Order Payload via Telegram / ላክ
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Feedback & Comment Interface Form Panel -->
+            <section id="comment-section">
+                <div class="bg-white/90 backdrop-blur-md p-8 rounded-3xl shadow-xl border border-slate-100">
+                    <div class="mb-6">
+                        <h3 class="text-2xl font-black text-slate-900 tracking-tight">Leave a Comment / አስተያየት</h3>
+                        <div class="w-12 h-1 bg-emerald-500 mt-2 rounded"></div>
+                    </div>
+
+                    <form id="comment-form" onsubmit="sendComment(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-xs uppercase font-bold text-slate-500 mb-1">Name / ስም</label>
+                            <input type="text" id="comment_name" required class="w-full border border-slate-200 rounded-xl p-3.5 focus:outline-none focus:border-cyan-500 bg-slate-50/50">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase font-bold text-slate-500 mb-1">Phone / ስልክ</label>
+                            <input type="tel" id="comment_phone" required class="w-full border border-slate-200 rounded-xl p-3.5 focus:outline-none focus:border-cyan-500 bg-slate-50/50">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase font-bold text-slate-500 mb-1">Comment / አስተያየት</label>
+                            <textarea id="comment_text" rows="5" required class="w-full border border-slate-200 rounded-xl p-3.5 focus:outline-none focus:border-cyan-500 bg-slate-50/50 text-sm" placeholder="Write your feedback here..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-cyan-600 hover:bg-cyan-700 text-white font-bold py-4 rounded-xl shadow-lg transition tracking-wide text-sm">
+                            Post Comment / ላክ
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+        </div>
+
+    </div> <!-- End Shared Drug Store Background Wrapping Container -->
+
+    <!-- Immersive Contact Section -->
+    <section id="contact-section" class="contact-shelf-bg text-slate-300 py-20 px-4 border-t border-slate-800 relative">
+        <div class="max-w-4xl mx-auto text-center space-y-10 z-10 relative">
+            <div>
+                <h3 class="text-4xl font-black text-white tracking-tight drop-shadow-md">Contact Our Team / ያግኙን</h3>
+                <div class="w-16 h-1 bg-cyan-400 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
+                <div class="p-6 bg-slate-900/90 rounded-2xl border border-slate-700/50 backdrop-blur-md shadow-xl">
+                    <p class="text-xs uppercase tracking-wider font-extrabold text-cyan-400 mb-2">📍 Location / አድራሻ</p>
+                    <p class="font-bold text-white text-base">Kazanchis, Addis Ababa</p>
+                </div>
+                <div class="p-6 bg-slate-900/90 rounded-2xl border border-slate-700/50 backdrop-blur-md shadow-xl">
+                    <p class="text-xs uppercase tracking-wider font-extrabold text-cyan-400 mb-2">📞 Phone / ስልክ</p>
+                    <p class="font-bold text-white text-base">+251 0900908646</p>
+                </div>
+                <div class="p-6 bg-slate-900/90 rounded-2xl border border-slate-700/50 backdrop-blur-md shadow-xl">
+                    <p class="text-xs uppercase tracking-wider font-extrabold text-cyan-400 mb-2">✈️ Telegram</p>
+                    <p class="font-bold text-white text-base">@JhonTheBaptistX</p>
+                </div>
+            </div>
+
+            <!-- Social Media Buttons -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-8 border-t border-slate-700/50">
+                <a href="#" class="p-4 bg-slate-900/80 hover:bg-slate-950 rounded-xl border border-slate-700/50 backdrop-blur-sm text-center text-white font-bold transition shadow-lg">Facebook</a>
+                <a href="#" class="p-4 bg-slate-900/80 hover:bg-slate-950 rounded-xl border border-slate-700/50 backdrop-blur-sm text-center text-white font-bold transition shadow-lg">TikTok</a>
+                <a href="#" class="p-4 bg-slate-900/80 hover:bg-slate-950 rounded-xl border border-slate-700/50 backdrop-blur-sm text-center text-white font-bold transition shadow-lg">YouTube</a>
+            </div>
+
+            <div class="text-xs text-slate-400 pt-8 border-t border-slate-700/50">
+                <p class="font-bold text-slate-300">Lucy Pharmacy Wholesaler Hub</p>
+                <p class="mt-1">© 2026 Lucy Pharmacy. All Rights Reserved. Engineered for Dr. Teshome Wammi.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- JavaScript Handling Code Auto-fill Selection -->
+    <script>
+        const BOT_TOKEN = "8888679598:AAG7ANpaZ_axAyKu44D0B-7AR94KzQ3akQs"; 
+        const CHAT_ID = "1293247094";
+        const ENDPOINT = `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`;
+
+        function selectMedicine(name, defaultQty) {
+            document.getElementById('order_medicine').value = name;
+            document.getElementById('order_quantity').value = defaultQty;
+            document.getElementById('order-section').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function escapeHtml(text) {
+            return text
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        async function sendOrder(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('order_name').value.trim();
+            const organization = document.getElementById('order_organization').value.trim();
+            const phone = document.getElementById('order_phone').value.trim();
+            const email = document.getElementById('order_email').value.trim();
+            const medicine = document.getElementById('order_medicine').value.trim();
+            const quantity = document.getElementById('order_quantity').value.trim();
+            const notes = document.getElementById('order_notes').value.trim();
+
+            const text = `<b>📦 New B2B Inventory Order Request</b>\n\n` +
+                         `<b>👤 Name:</b> ${escapeHtml(name)}\n` +
+                         `<b>🏢 Organization:</b> ${escapeHtml(organization || "N/A")}\n` +
+                         `<b>📞 Phone:</b> ${escapeHtml(phone)}\n` +
+                         `<b>✉️ Email:</b> ${escapeHtml(email)}\n` +
+                         `<b>💊 Medicine:</b> ${escapeHtml(medicine)}\n` +
+                         `<b>📊 Quantity:</b> ${escapeHtml(quantity)}\n` +
+                         `<b>📝 Notes:</b> ${escapeHtml(notes || "None")}`;
+
+            try {
+                const response = await fetch(ENDPOINT, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ chat_id: CHAT_ID, text: text, parse_mode: 'HTML' })
+                });
+
+                if (response.ok) {
+                    alert("Order payload dispatched successfully!");
+                    document.getElementById('order-form').reset();
+                    document.getElementById('order_name').value = "melikte yohannes";
+                } else {
+                    alert("Error processing form payload routing over API.");
+                }
+            } catch (error) {
+                alert("Critical transport connection failure.");
+            }
+        }
+
+        async function sendComment(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('comment_name').value.trim();
+            const phone = document.getElementById('comment_phone').value.trim();
+            const comment = document.getElementById('comment_text').value.trim();
+
+            const text = `<b>💬 New Website Feedback/Comment</b>\n\n` +
+                         `<b>👤 Name:</b> ${escapeHtml(name)}\n` +
+                         `<b>📞 Phone:</b> ${escapeHtml(phone)}\n` +
+                         `<b>📝 Comment:</b>\n${escapeHtml(comment)}`;
+
+            try {
+                const response = await fetch(ENDPOINT, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ chat_id: CHAT_ID, text: text, parse_mode: 'HTML' })
+                });
+
+                if (response.ok) {
+                    alert("Comment posted successfully! Thank you for your feedback.");
+                    document.getElementById('comment-form').reset();
+                } else {
+                    alert("Error submitting comment payload to server.");
+                }
+            } catch (error) {
+                alert("Network boundary interface exception.");
+            }
+        }
+    </script>
+</body>
+</html>
